@@ -2,12 +2,12 @@
   "sources": {
     "certspotter": {
       "tiktok.com": {
-        "after": 18871154110,
-        "caught_up": true,
-        "last_poll": "2026-12-08T20:19:01Z"
+        "after": 18906361810,
+        "caught_up": false,
+        "last_poll": "2026-12-09T14:42:16Z"
       }
     }
   },
-  "updated_at": "2026-12-08T20:19:01Z",
+  "updated_at": "2026-12-09T14:42:16Z",
   "version": 2
 }
