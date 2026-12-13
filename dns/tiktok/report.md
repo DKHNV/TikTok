@@ -1,6 +1,6 @@
 # Tiktok DNS Maintenance Report
 
-Generated: `2026-12-12T16:49:03Z`
+Generated: `2026-12-13T08:31:05Z`
 
 ## DNS lifecycle
 
@@ -38,12 +38,12 @@ Average stability: **90.0%**
 
 | Hostname | State | Since | Observations | Last error | IPv4 | Stability | Samples |
 |---|---|---|---:|---|---|---:|---:|
-| `ads-service.tiktok.com` | dead | `2026-08-21T07:46:59Z` | 333 | TIMEOUT | 209.127.230.4 | 0.0 | 21 |
-| `notifications.tiktok.com` | dead | `2026-08-21T07:46:59Z` | 333 | TIMEOUT | 130.44.213.67 | 0.0 | 21 |
+| `ads-service.tiktok.com` | dead | `2026-08-21T07:46:59Z` | 334 | TIMEOUT | 209.127.230.4 | 0.0 | 21 |
+| `notifications.tiktok.com` | dead | `2026-08-21T07:46:59Z` | 334 | TIMEOUT | 130.44.213.67 | 0.0 | 21 |
 
 ## Discovery
 
-Discovery state updated: `2026-12-12T16:49:03Z`
+Discovery state updated: `2026-12-13T08:31:05Z`
 
 ## Notes
 
