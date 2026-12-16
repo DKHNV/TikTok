@@ -3,9 +3,9 @@
     "accounts.scm-us.tiktok.com": {
       "attempts": [
         {
-          "cipher": "TLS_AES_256_GCM_SHA384",
+          "cipher": "TLS_AES_128_GCM_SHA256",
           "http_status": 404,
-          "ip": "23.195.81.64",
+          "ip": "151.101.130.73",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -168,21 +168,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 404,
+          "ip": "151.101.130.73",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "accounts.scm-us.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.64",
-        "23.195.81.96",
-        "23.217.104.196"
+        "151.101.130.73",
+        "151.101.194.73",
+        "151.101.2.73"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -195,9 +203,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 336,
+      "consecutive_failures": 337,
       "ever_alive": false,
-      "failure_observations": 336,
+      "failure_observations": 337,
       "failure_since": "2026-08-21T07:46:59Z",
       "first_seen": "2026-08-21T07:46:59Z",
       "history": [
@@ -352,15 +360,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 19,
-      "history_samples": 19,
+      "history_failures": 20,
+      "history_samples": 20,
       "history_successes": 0,
       "hostname": "ads-service.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": {
-        "at": "2026-12-15T04:58:30Z",
+        "at": "2026-12-16T03:40:51Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -550,20 +566,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 403,
+          "ip": "199.60.103.228",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "apac-marketing.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
         "199.60.103.228",
         "199.60.103.28"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -572,7 +596,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 404,
-          "ip": "23.192.223.201",
+          "ip": "23.223.247.199",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -735,21 +759,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 404,
+          "ip": "23.223.247.199",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "developers.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.192.223.201",
-        "23.192.223.205",
-        "23.195.81.107"
+        "23.223.247.199",
+        "23.223.247.211",
+        "23.53.35.238"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -758,7 +790,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 200,
-          "ip": "184.25.255.148",
+          "ip": "23.15.3.141",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -921,21 +953,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 200,
+          "ip": "23.15.3.141",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "eu.safety-enforcement.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "184.25.255.148",
-        "23.195.81.112",
-        "23.195.81.82"
+        "23.15.3.141",
+        "23.15.3.146",
+        "23.53.11.79"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -944,7 +984,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 302,
-          "ip": "23.195.81.139",
+          "ip": "23.205.106.14",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -1107,21 +1147,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 302,
+          "ip": "23.205.106.14",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "in.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.139",
-        "23.195.81.147",
-        "23.195.81.152"
+        "23.205.106.14",
+        "23.205.106.19",
+        "23.205.106.22"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1130,7 +1178,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 200,
-          "ip": "23.195.81.139",
+          "ip": "23.48.104.37",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -1293,21 +1341,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 200,
+          "ip": "23.48.104.37",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "live-backstage.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.139",
-        "23.195.81.147",
-        "23.195.81.152"
+        "23.48.104.37",
+        "23.48.104.42",
+        "23.48.104.44"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1316,7 +1372,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 502,
-          "ip": "23.195.81.139",
+          "ip": "23.48.104.37",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -1479,21 +1535,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 502,
+          "ip": "23.48.104.37",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "music.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.139",
-        "23.195.81.147",
-        "23.195.81.152"
+        "23.48.104.37",
+        "23.48.104.42",
+        "23.48.104.44"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1502,7 +1566,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 404,
-          "ip": "23.195.81.120",
+          "ip": "2.18.67.77",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -1665,21 +1729,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 404,
+          "ip": "2.18.67.77",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "newsroom.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.120",
-        "23.195.81.96",
-        "23.217.104.207"
+        "2.18.67.77",
+        "2.18.67.93",
+        "23.223.247.196"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -1692,9 +1764,9 @@
           "status": "TIMEOUT"
         }
       ],
-      "consecutive_failures": 336,
+      "consecutive_failures": 337,
       "ever_alive": false,
-      "failure_observations": 336,
+      "failure_observations": 337,
       "failure_since": "2026-08-21T07:46:59Z",
       "first_seen": "2026-08-21T07:46:59Z",
       "history": [
@@ -1849,15 +1921,23 @@
             "TIMEOUT"
           ],
           "type": "TIMEOUT"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "result": "FAILURE",
+          "statuses": [
+            "TIMEOUT"
+          ],
+          "type": "TIMEOUT"
         }
       ],
-      "history_failures": 19,
-      "history_samples": 19,
+      "history_failures": 20,
+      "history_samples": 20,
       "history_successes": 0,
       "hostname": "notifications.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": {
-        "at": "2026-12-15T04:58:30Z",
+        "at": "2026-12-16T03:40:51Z",
         "attempts": [
           {
             "detail": "timed out",
@@ -1884,7 +1964,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 200,
-          "ip": "23.195.81.139",
+          "ip": "23.48.104.37",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2047,21 +2127,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 200,
+          "ip": "23.48.104.37",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "safety-enforcement.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.139",
-        "23.195.81.147",
-        "23.195.81.152"
+        "23.48.104.37",
+        "23.48.104.42",
+        "23.48.104.44"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2070,7 +2158,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 200,
-          "ip": "23.195.81.139",
+          "ip": "23.221.227.196",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2233,21 +2321,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 200,
+          "ip": "23.221.227.196",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "scm-us.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.139",
-        "23.195.81.147",
-        "23.195.81.152"
+        "23.221.227.196",
+        "23.221.227.202",
+        "23.221.227.203"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2256,7 +2352,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 200,
-          "ip": "23.195.81.139",
+          "ip": "23.205.106.19",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2419,21 +2515,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 200,
+          "ip": "23.205.106.19",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "seller-id.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.139",
-        "23.195.81.147",
-        "23.195.81.152"
+        "23.205.106.19",
+        "23.205.106.22",
+        "23.48.104.37"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2442,7 +2546,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 302,
-          "ip": "23.192.223.199",
+          "ip": "184.25.127.136",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2605,21 +2709,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 302,
+          "ip": "184.25.127.136",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "support.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.192.223.199",
-        "23.192.223.202",
-        "23.195.81.120"
+        "184.25.127.136",
+        "184.25.127.153",
+        "23.223.247.210"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2628,7 +2740,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 301,
-          "ip": "23.195.81.139",
+          "ip": "23.48.104.42",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -2791,21 +2903,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 301,
+          "ip": "23.48.104.42",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.139",
-        "23.195.81.147",
-        "23.195.81.152"
+        "23.48.104.42",
+        "23.48.104.44",
+        "23.48.104.46"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -2977,20 +3097,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 503,
+          "ip": "18.198.163.56",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "tracking.infobip.account.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
         "18.198.163.56",
         "18.198.218.66"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3162,20 +3290,28 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 503,
+          "ip": "18.198.163.56",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "tracking.infobip.service.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
         "18.198.163.56",
         "18.198.218.66"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3184,7 +3320,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 404,
-          "ip": "23.195.81.139",
+          "ip": "23.212.251.142",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -3347,21 +3483,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 404,
+          "ip": "23.212.251.142",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "tv.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.139",
-        "23.195.81.147",
-        "23.195.81.152"
+        "23.212.251.142",
+        "23.212.251.149",
+        "23.212.251.150"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3370,7 +3514,7 @@
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
           "http_status": 200,
-          "ip": "23.1.254.202",
+          "ip": "173.223.163.197",
           "port": 443,
           "status": "HTTPS_OK",
           "tls_version": "TLSv1.3"
@@ -3533,21 +3677,29 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "http_status": 200,
+          "ip": "173.223.163.197",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "HTTPS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "us.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.1.254.202",
-        "23.1.254.203",
-        "23.1.254.204"
+        "173.223.163.197",
+        "173.223.163.201",
+        "173.223.163.204"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     },
@@ -3555,10 +3707,9 @@
       "attempts": [
         {
           "cipher": "TLS_AES_256_GCM_SHA384",
-          "http_status": 200,
-          "ip": "23.195.81.105",
+          "ip": "23.213.158.68",
           "port": 443,
-          "status": "HTTPS_OK",
+          "status": "TLS_OK",
           "tls_version": "TLSv1.3"
         }
       ],
@@ -3719,25 +3870,32 @@
           "result": "ALIVE",
           "tls_version": "TLSv1.3",
           "type": "HTTPS_OK"
+        },
+        {
+          "at": "2026-12-16T03:40:51Z",
+          "ip": "23.213.158.68",
+          "result": "ALIVE",
+          "tls_version": "TLSv1.3",
+          "type": "TLS_OK"
         }
       ],
       "history_failures": 0,
-      "history_samples": 19,
-      "history_successes": 19,
+      "history_samples": 20,
+      "history_successes": 20,
       "hostname": "www.tiktok.com",
-      "last_check": "2026-12-15T04:58:30Z",
+      "last_check": "2026-12-16T03:40:51Z",
       "last_failure": null,
       "last_ipv4": [
-        "23.195.81.105",
-        "23.195.81.112",
-        "23.195.81.59"
+        "23.213.158.68",
+        "23.213.158.71",
+        "23.213.158.72"
       ],
       "last_result": "ALIVE",
-      "last_success": "2026-12-15T04:58:30Z",
+      "last_success": "2026-12-16T03:40:51Z",
       "stability_score": 100.0,
       "status": "alive"
     }
   },
-  "updated_at": "2026-12-15T04:58:30Z",
+  "updated_at": "2026-12-16T03:40:51Z",
   "version": 3
 }
