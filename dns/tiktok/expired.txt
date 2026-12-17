@@ -1,5 +1,3 @@
 drs.gw.us.tiktok.com
 info.tiktok.com
 mi-marketing.tiktok.com
-partner-us.tiktok.com
-wfa.tiktok.com

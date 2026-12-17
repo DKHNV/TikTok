@@ -1,2 +1,4 @@
 abs-session.tiktok.com
 e.tiktok.com
+partner-us.tiktok.com
+wfa.tiktok.com
