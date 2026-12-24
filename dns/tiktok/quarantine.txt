@@ -2,6 +2,5 @@ abs-session.tiktok.com
 developer-sg.tiktok.com
 e.tiktok.com
 egress.gw.us.tiktok.com
-eu.tiktok.com
 partner-us.tiktok.com
 wfa.tiktok.com
