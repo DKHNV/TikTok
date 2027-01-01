@@ -3,11 +3,11 @@
     "certspotter": {
       "tiktok.com": {
         "after": 19389539919,
-        "caught_up": false,
-        "last_poll": "2027-01-01T09:39:48Z"
+        "caught_up": true,
+        "last_poll": "2027-01-01T21:17:21Z"
       }
     }
   },
-  "updated_at": "2027-01-01T09:39:48Z",
+  "updated_at": "2027-01-01T21:17:21Z",
   "version": 2
 }
